@@ -28,8 +28,8 @@
 
 1. Клонировать репозиторий:
    ```bash
-   git clone https://github.com/DaDiaz3/inDrive-map-prototype.git
-   cd inDrive-map-prototype
+   https://github.com/lekr01/indrive.git
+   
 
 2.	Создать виртуальное окружение и установить зависимости:
 	```bash
